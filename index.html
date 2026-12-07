@@ -1,72 +1,81 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Site 3D</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="MTSCODE — e-mail para desenvolvedores. Envie e-mails transacionais e de marketing em grande escala sem cair no spam.">
+    <meta name="theme-color" content="#000000">
+    <title>MTSCODE — Email para desenvolvedores</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
     <link rel="stylesheet" href="style.css">
-      <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 </head>
 <body>
-     <img class="image-gradient" src="gradient.png" alt="gradient">
-     <div class="layer-blur"></div>
+    <div class="bg" aria-hidden="true">
+        <div class="bg-gradient"></div>
+        <div class="bg-blur"></div>
+        <div class="bg-noise"></div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-     <div class="container">
-        <header>
-             <h1 data-aos="fade-down" data-aos-duration="1500" class="logo">MTSCODE</h1>
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo" data-aos="fade-down">MTS<span>CODE</span></a>
 
-             <nav>
-                <a data-aos="fade-down" data-aos-duration="1500" href="#">EMPRESA</a>
-                <a data-aos="fade-down" data-aos-duration="2000" href="#">FEATURES</a>
-                <a data-aos="fade-down" data-aos-duration="2500" href="#">RECURSOS</a>
-                <a data-aos="fade-down" data-aos-duration="3000" href="#">DOCS</a>
-             </nav>
+            <nav class="nav" id="nav" aria-label="Navegação principal">
+                <a href="#" data-aos="fade-down" data-aos-delay="100">Empresa</a>
+                <a href="#" data-aos="fade-down" data-aos-delay="200">Features</a>
+                <a href="#" data-aos="fade-down" data-aos-delay="300">Recursos</a>
+                <a href="#" data-aos="fade-down" data-aos-delay="400">Docs</a>
+                <a href="#" class="btn btn-light nav-login">Login</a>
+            </nav>
 
-             <button data-aos="fade-down" data-aos-duration="1500" class="btn-signing">LOGIN</button>
-        </header>
-
-        <main>
-            <div class="content">
-                <div data-aos="fade-zoom-in"
-                data-aos-easing="ease-in-back"
-                data-aos-delay="300"
-                data-aos-offset="0" data-aos-duration="1500" class="tag-box">
-                    <div class="tag">INTRODUZINDO &wedbar;</div>
-                </div> 
-
-                <h1 data-aos="fade-zoom-in"
-                data-aos-easing="ease-in-back"
-                data-aos-delay="300"
-                data-aos-offset="0" data-aos-duration="2000" >EMAIL PARA<br>DESENVOLVEDORES</h1>
-
-                <p data-aos="fade-zoom-in"
-                data-aos-easing="ease-in-back"
-                data-aos-delay="300"
-                data-aos-offset="0" data-aos-duration="2500"  class="description">a melhor maneira de alcançar pessoas interessadas em evitar pastas de spam, e-mails transacionais e de marketing em grande escala</p>
-
-                <div data-aos="fade-zoom-in"
-                data-aos-easing="ease-in-back"
-                data-aos-delay="300"
-                data-aos-offset="0" data-aos-duration="3000"  class="buttons">
-                    <a href="#" class="btn-get-started">Documentos &gt;</a>
-                    <a href="" class="btn-signing-main">Comece agora &gt;</a>
-                </div>
+            <div class="header-actions">
+                <a href="#" class="btn btn-light header-login" data-aos="fade-down">Login</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+                    <span></span><span></span><span></span>
+                </button>
             </div>
-        </main>
+        </div>
+    </header>
 
-        <spline-viewer data-aos="fade-zoom-in"
-                data-aos-easing="ease-in-back"
-                data-aos-delay="300"
-                data-aos-offset="0" data-aos-duration="3000" class="robot-3d" url="https://prod.spline.design/MZ5lCcnB9cdbh-S3/scene.splinecode"></spline-viewer>
+    <main class="hero container">
+        <div class="hero-content">
+            <div class="tag-box" data-aos="fade-up">
+                <span class="tag"><span class="tag-dot"></span>Introduzindo &rarr;</span>
+            </div>
 
-     </div>
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                Email para<br><span class="gradient-text" data-scramble>desenvolvedores</span>
+            </h1>
 
-     <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.68/build/spline-viewer.js"></script>
+            <p class="hero-description" data-aos="fade-up" data-aos-delay="200">
+                A melhor maneira de alcançar pessoas, evitando a pasta de spam, com e-mails transacionais e de marketing em grande escala.
+            </p>
 
-       <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-  <script>
-    AOS.init();
-  </script>
-    
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="300">
+                <a href="#" class="btn btn-light btn-lg">Comece agora <span aria-hidden="true">&rarr;</span></a>
+                <a href="#" class="btn btn-outline btn-lg">Documentação</a>
+            </div>
+
+            <ul class="hero-stats" data-aos="fade-up" data-aos-delay="400">
+                <li><strong data-count="99.9" data-decimals="1" data-suffix="%">99,9%</strong><span>entregabilidade</span></li>
+                <li><strong data-count="10" data-suffix="M+">10M+</strong><span>e-mails/dia</span></li>
+                <li><strong data-count="1" data-prefix="&lt;" data-suffix="s">&lt;1s</strong><span>latência média</span></li>
+            </ul>
+        </div>
+
+        <div class="hero-visual" data-aos="zoom-in" data-aos-delay="200">
+            <spline-viewer class="robot-3d" loading-anim-type="spinner-small-dark"
+                url="https://prod.spline.design/MZ5lCcnB9cdbh-S3/scene.splinecode"></spline-viewer>
+        </div>
+    </main>
+
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.68/build/spline-viewer.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
